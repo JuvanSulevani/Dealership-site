@@ -1,0 +1,98 @@
+/* ========================================
+   Trade-In Page
+   ======================================== */
+.tradein-page__hero {
+  padding: 140px 24px 60px;
+  text-align: center;
+  background: var(--gradient-dark);
+}
+
+.tradein-page__hero h1 {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.tradein-page__hero p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.tradein-page__content {
+  padding: 48px 24px 80px;
+  max-width: 800px;
+}
+
+.tradein-page__form {
+  padding: 36px 32px;
+}
+
+.tradein-page__form h2 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.tradein-page__desc {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  margin-bottom: 28px;
+}
+
+.tradein-page__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.tradein-page__field label {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tradein-page__field input,
+.tradein-page__field select,
+.tradein-page__field textarea {
+  width: 100%;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--border-radius-sm);
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+}
+
+.tradein-page__field input:focus,
+.tradein-page__field select:focus,
+.tradein-page__field textarea:focus {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.1);
+}
+
+.tradein-page__field select option {
+  background: var(--bg-secondary);
+}
+
+.tradein-page__field textarea {
+  resize: vertical;
+}
+
+.tradein-page__field--full {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 600px) {
+  .tradein-page__grid {
+    grid-template-columns: 1fr;
+  }
+}

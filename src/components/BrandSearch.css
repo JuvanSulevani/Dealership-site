@@ -1,0 +1,87 @@
+/* ========================================
+   Brand Search
+   ======================================== */
+.brand-search {
+  padding: 70px 0;
+  background: var(--bg-primary);
+}
+
+.brand-search__title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 900;
+  text-align: center;
+  letter-spacing: 5px;
+  margin-bottom: 48px;
+}
+
+.brand-search__grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.brand-search__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transition: var(--transition-smooth);
+}
+
+.brand-search__item:hover {
+  transform: scale(1.1);
+}
+
+.brand-search__logo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.brand-search__item:hover .brand-search__logo {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.15);
+  background: rgba(0, 212, 255, 0.05);
+}
+
+.brand-search__letter {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  transition: var(--transition-smooth);
+}
+
+.brand-search__item:hover .brand-search__letter {
+  color: var(--accent-cyan);
+}
+
+.brand-search__name {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .brand-search__grid {
+    gap: 20px;
+  }
+
+  .brand-search__logo {
+    width: 56px;
+    height: 56px;
+  }
+
+  .brand-search__letter {
+    font-size: 1.2rem;
+  }
+}

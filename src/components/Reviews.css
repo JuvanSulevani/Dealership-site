@@ -1,0 +1,57 @@
+/* ========================================
+   Reviews
+   ======================================== */
+.reviews {
+  padding: var(--section-padding);
+  background: var(--bg-secondary);
+}
+
+.reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 48px;
+}
+
+.reviews__card {
+  padding: 36px 28px;
+  text-align: center;
+}
+
+.reviews__name {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin-bottom: 18px;
+  color: var(--text-primary);
+}
+
+.reviews__stars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+.reviews__star {
+  color: #f5c518;
+  font-size: 1rem;
+}
+
+.reviews__text {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.7;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .reviews__grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

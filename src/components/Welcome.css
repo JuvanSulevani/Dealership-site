@@ -1,0 +1,74 @@
+/* ========================================
+   Welcome
+   ======================================== */
+.welcome {
+  position: relative;
+  padding: 100px 0;
+  background: url('/showroom-bg.png') center/cover no-repeat fixed;
+  overflow: hidden;
+}
+
+.welcome__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 10, 15, 0.75) 0%,
+    rgba(10, 10, 15, 0.85) 100%
+  );
+}
+
+.welcome__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 900px;
+}
+
+.welcome__eyebrow {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 400;
+  letter-spacing: 6px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.welcome__title {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: 8px;
+  margin-bottom: 40px;
+}
+
+.welcome__text {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.welcome__cta {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.welcome__phone {
+  color: var(--text-muted);
+  font-style: italic;
+  transition: var(--transition-smooth);
+}
+
+.welcome__phone:hover {
+  color: var(--accent-cyan);
+}
+
+@media (max-width: 768px) {
+  .welcome__title {
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+  }
+}

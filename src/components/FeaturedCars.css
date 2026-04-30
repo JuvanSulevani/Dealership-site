@@ -1,0 +1,182 @@
+/* ========================================
+   Featured Cars (Instagram)
+   ======================================== */
+.featured {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f0f2f5 0%, #e8eaed 100%);
+}
+
+.featured__title {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  font-weight: 900;
+  text-align: center;
+  color: #1a1c28;
+  margin-bottom: 10px;
+}
+
+.featured__subtitle {
+  text-align: center;
+  color: #6b6f80;
+  font-size: 1rem;
+  margin-bottom: 48px;
+}
+
+.featured__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.featured__card {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid #dbdbdb;
+  transition: var(--transition-smooth);
+}
+
+.featured__card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  transform: translateY(-4px);
+}
+
+.featured__card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+}
+
+.featured__avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #1a1c28;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.55rem;
+  font-weight: 800;
+  color: #00d4ff;
+  letter-spacing: 0.5px;
+}
+
+.featured__card-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.featured__handle {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1a1c28;
+}
+
+.featured__location {
+  font-size: 0.7rem;
+  color: #8e8e8e;
+}
+
+.featured__dots {
+  color: #8e8e8e;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+/* Image placeholder */
+.featured__image {
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.featured__image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.featured__logo-watermark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.4;
+}
+
+.logo-mark {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 1.2rem;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.logo-mark-text {
+  font-family: var(--font-heading);
+  font-size: 0.45rem;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+/* Footer */
+.featured__card-footer {
+  padding: 12px 14px;
+}
+
+.featured__actions {
+  display: flex;
+  gap: 14px;
+  color: #1a1c28;
+  margin-bottom: 8px;
+}
+
+.featured__actions svg {
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.featured__actions svg:hover {
+  color: #ed4956;
+}
+
+.featured__likes {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1a1c28;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.featured__desc {
+  font-size: 0.78rem;
+  color: #1a1c28;
+  line-height: 1.5;
+}
+
+.featured__desc strong {
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .featured__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .featured__grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
